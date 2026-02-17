@@ -1,0 +1,27 @@
+# Android / Gradle build outputs
+build/
+**/build/
+.gradle/
+captures/
+
+# Kotlin/Java compiled artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Local SDK config
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db

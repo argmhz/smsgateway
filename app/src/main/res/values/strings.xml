@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Gateway</string>
+    <string name="hello_world">SMS Gateway starter app</string>
+    <string name="subtitle">Send en test-SMS via din gateway</string>
+    <string name="connection_status">Forbindelse</string>
+    <string name="status_connected">Forbundet</string>
+    <string name="status_disconnected">Ikke forbundet</string>
+    <string name="permission_required">Tillad SMS for at gateway kan fungere</string>
+    <string name="status_meta">Seneste ping/pong: -</string>
+    <string name="open_status">Status</string>
+    <string name="status_title">Status</string>
+    <string name="token_status_unknown">Token: ukendt</string>
+    <string name="token_status_set">Token: sat</string>
+    <string name="token_status_missing">Token: mangler</string>
+    <string name="open_settings">Indstillinger</string>
+    <string name="settings_title">Indstillinger</string>
+    <string name="provider_url">Provider URL</string>
+    <string name="provider_token">Sikkerheds-token</string>
+    <string name="ack_timeout_minutes">Ack timeout (minutter)</string>
+    <string name="save_settings">Gem indstillinger</string>
+    <string name="settings_saved">Indstillinger gemt</string>
+    <string name="test_connection">Test forbindelse</string>
+    <string name="test_ok">Forbindelse OK</string>
+    <string name="test_failed">Forbindelse fejlede</string>
+    <string name="missing_config">Udfyld URL og token først</string>
+    <string name="service_running">Gateway kører i baggrunden</string>
+    <string name="service_channel_name">Gateway service</string>
+    <string name="status_detail">Venter på forbindelse til provider</string>
+</resources>

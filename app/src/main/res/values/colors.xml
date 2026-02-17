@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#2A5C45</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_secondary">#B85A2A</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+    <color name="surface">#F2EEE8</color>
+    <color name="on_surface">#2A2724</color>
+    <color name="muted">#6A645D</color>
+    <color name="card">#FFFDF9</color>
+    <color name="status_connected">#1E6A3C</color>
+    <color name="status_disconnected">#8A1C1C</color>
+    <color name="status_connecting">#C06722</color>
+    <color name="pattern_ink">#3A352F</color>
+</resources>
